@@ -86,7 +86,13 @@ This project is continuously evolving and being improved step by step.
 
 | | |
 | :---: | :---: |
-| 
+| <img src="assets/screenshots/home.jpg" width="180"> | <img src="assets/screenshots/join-group.jpg" width="180"> |
+| **Home** | **Join Group** |
+| <img src="assets/screenshots/chat.jpg" width="180"> | <img src="assets/screenshots/all-words.jpg" width="180"> |
+| **Group Chat** | **All Words** |
+| <img src="assets/screenshots/sentences.jpg" width="180"> | |
+| **Sentences** | |
+</div> 
 
 ## Developer
 
