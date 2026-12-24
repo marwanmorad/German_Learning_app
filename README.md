@@ -86,13 +86,7 @@ This project is continuously evolving and being improved step by step.
 
 | | |
 | :---: | :---: |
-| <img src="assets/screenshots/Auth.jpg" width="250"> <br> Login Screen | <img src="assets/screenshots/home.jpg" width="250"> <br> Home Screen |
-| <img src="assets/screenshots/chats.jpg" width="250"> <br> Messages | <img src="assets/screenshots/Words.jpg" width="250"> <br> Words List |
-| <img src="assets/screenshots/Translator.jpg" width="250"> <br> Translator | <img src="assets/screenshots/AI Assistant.jpg" width="250"> <br> AI Assistant |
-| <img src="assets/screenshots/Notifications.jpg" width="250"> <br> Notifications | <img src="assets/screenshots/Settings.jpg" width="250"> <br> Profile |
-
-</div
----
+| 
 
 ## Developer
 
